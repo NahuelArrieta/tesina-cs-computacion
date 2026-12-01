@@ -154,6 +154,16 @@ def extract_metrics(
         )
         timeseries = {"stability": str(stability_output)}
 
+        expected_congestion_files = {
+            aggregate_directory / f"metrics_congestion_{zone}_by_interval.csv"
+            for zone in congestion_seed_rows
+        }
+        for existing_file in aggregate_directory.glob(
+            "metrics_congestion_*_by_interval.csv"
+        ):
+            if existing_file not in expected_congestion_files:
+                existing_file.unlink()
+
         for zone, seed_rows in congestion_seed_rows.items():
             output_file = (
                 aggregate_directory

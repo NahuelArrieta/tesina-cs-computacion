@@ -145,6 +145,8 @@ PYTHONPATH=code python code/pipeline/generate_offline_artifacts/main.py sample
 ```
 
 Los campos adicionales del manifiesto son `incident`, `detectors` y `subgraph`.
+Si `subgraph` es `null`, no se extrae un subgrafo upstream y `subgraph.graphml`
+se exporta con la red completa (`graph.graphml`).
 Los valores raíz `begin_s` y `end_s` definen también la ventana temporal de la
 simulación; no se mantiene un bloque `simulation` duplicado. La Etapa 2 genera
 los artefactos generales una sola vez y valida
@@ -320,5 +322,7 @@ manifiestos de visualización.
 Antes de generar resultados, Stage 5 verifica que existan los JSON y CSV
 agregados de todas las combinaciones declaradas por el manifiesto:
 `p0/m0` y cada penetración positiva con `m1`, `m2` y `m3`. También exige los
-CSV de las cuatro zonas de congestión. Si falta algún archivo, termina antes
-de modificar los gráficos o el reporte.
+CSV de las zonas de congestión esperadas (las cuatro zonas cuando `subgraph`
+está definido, o `incident_street` y `upstream_streets` cuando `subgraph` es
+`null`). Si falta algún archivo, termina antes de modificar los gráficos o el
+reporte.

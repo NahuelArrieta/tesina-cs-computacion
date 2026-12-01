@@ -147,7 +147,9 @@ def _metric_spec(metric_name: str) -> MetricSpec:
     return METRICS.get(metric_name, MetricSpec(metric_name.replace("_", " ").title()))
 
 
-def _zone_label(zone: str) -> str:
+def _zone_label(zone: str, *, full_network: bool = False) -> str:
+    if full_network and zone == "upstream_streets":
+        return "Complete network"
     return ZONE_LABELS.get(zone, zone.replace("_", " ").title())
 
 ## Utility functions
@@ -242,12 +244,16 @@ class ExperimentStore:
         except (TypeError, ValueError):
             return []
 
-    def has_congestion_data(self) -> bool:
-        return any(
-            zone in values.get("congestion", {})
+    def available_congestion_zones(self) -> list[str]:
+        present = {
+            zone
             for values in self.aggregated.values()
-            for zone in CONGESTION_ZONE_ORDER
-        )
+            for zone in values.get("congestion", {})
+        }
+        return [z for z in CONGESTION_ZONE_ORDER if z in present]
+
+    def has_congestion_data(self) -> bool:
+        return bool(self.available_congestion_zones())
 
     def discover_congestion_zones(self) -> list[str]:
         prefix, suffix = "metrics_congestion_", "_by_interval.csv"
@@ -666,11 +672,17 @@ def visualize_metrics(
         )
         artifacts.extend(_plot_boxplots_by_penetration(store, "efficiency", key, config))
 
+    full_network = manifest is not None and manifest.get("subgraph") is None
+
     # 2. Congestion by zone
-    if store.has_congestion_data():
+    congestion_zones = store.available_congestion_zones()
+    if congestion_zones:
         for key in CONGESTION_KEYS:
             spec = _metric_spec(key)
-            panels = [(_zone_label(z), ("congestion", z, key)) for z in CONGESTION_ZONE_ORDER]
+            panels = [
+                (_zone_label(z, full_network=full_network), ("congestion", z, key))
+                for z in congestion_zones
+            ]
             artifacts.extend(
                 _plot_penetration_grid(
                     store,
@@ -721,7 +733,7 @@ def visualize_metrics(
 
     # 5. Temporal series of congestion metrics by zone
     for zone in store.discover_congestion_zones():
-        z_label = _zone_label(zone)
+        z_label = _zone_label(zone, full_network=full_network)
         for key in CONGESTION_TIMESERIES_KEYS:
             spec = _metric_spec(key)
             artifacts.extend(

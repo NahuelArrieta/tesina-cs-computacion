@@ -143,7 +143,7 @@ def get_zones(
         incident_edge: Identifier of the incident street.
 
     Returns:
-        zones: Dictionary mapping zone names to lists of node IDs.
+        zones: Dictionary mapping non-empty zone names to lists of node IDs.
     """
     
     incident_street_nodes = {incident_edge}
@@ -161,4 +161,4 @@ def get_zones(
         "alternative_routes": list(alternative_routes),
         "other_zones": list(all_nodes),
     }
-    return zones
+    return {zone: nodes for zone, nodes in zones.items() if nodes}

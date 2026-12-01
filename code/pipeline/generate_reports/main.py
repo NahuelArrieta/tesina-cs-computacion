@@ -23,6 +23,17 @@ CONGESTION_ZONES = (
     "other_zones",
 )
 
+FULL_NETWORK_CONGESTION_ZONES = (
+    "incident_street",
+    "upstream_streets",
+)
+
+
+def _expected_congestion_zones(manifest: dict[str, object]) -> tuple[str, ...]:
+    if manifest.get("subgraph") is None:
+        return FULL_NETWORK_CONGESTION_ZONES
+    return CONGESTION_ZONES
+
 
 def validate_aggregated_metrics(
     manifest: dict[str, object],
@@ -38,6 +49,7 @@ def validate_aggregated_metrics(
         for penetration in configured
         if penetration > 0.0
     ]
+    expected_zones = _expected_congestion_zones(manifest)
     missing: list[str] = []
 
     for penetration in penetrations:
@@ -51,7 +63,7 @@ def validate_aggregated_metrics(
             ]
             required_files.extend(
                 directory / f"metrics_congestion_{zone}_by_interval.csv"
-                for zone in CONGESTION_ZONES
+                for zone in expected_zones
             )
             for required_file in required_files:
                 if not required_file.is_file():

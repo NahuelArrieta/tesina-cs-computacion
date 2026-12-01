@@ -48,6 +48,9 @@ def _load_experiment(manifest_file: Path, experiment_name: str) -> dict[str, Any
     missing = [key for key in required if key not in manifest]
     if missing:
         raise ValueError(f"Manifest is missing Stage 2 fields: {', '.join(missing)}")
+    subgraph_config = manifest["subgraph"]
+    if subgraph_config is not None and not isinstance(subgraph_config, dict):
+        raise ValueError("Manifest field 'subgraph' must be an object or null")
     return manifest
 
 
@@ -89,14 +92,23 @@ def generate_artifacts(
     )
 
     incident = manifest["incident"]
+    incident_edge = str(incident["edge"])
+    if incident_edge not in graph:
+        raise ValueError(
+            f"Incident edge '{incident_edge}' not found in the provided graph."
+        )
+
     subgraph_config = manifest["subgraph"]
-    subgraph = extract_upstream_subgraph(
-        graph,
-        incident_edge=str(incident["edge"]),
-        min_prob_threshold=float(subgraph_config["min_probability"]),
-        max_seconds_travel=float(subgraph_config["max_travel_time_s"]),
-        intersection_delay=float(subgraph_config["intersection_delay_s"]),
-    )
+    if subgraph_config is None:
+        subgraph = graph.copy()
+    else:
+        subgraph = extract_upstream_subgraph(
+            graph,
+            incident_edge=incident_edge,
+            min_prob_threshold=float(subgraph_config["min_probability"]),
+            max_seconds_travel=float(subgraph_config["max_travel_time_s"]),
+            intersection_delay=float(subgraph_config["intersection_delay_s"]),
+        )
     subgraph_file = artifacts_directory / "subgraph.graphml"
     export_dual_graph(subgraph, str(subgraph_file))
 
