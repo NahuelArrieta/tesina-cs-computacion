@@ -124,6 +124,35 @@ El resultado incluye 50 muestras por distribución y guarda reproduciblemente,
 dentro de un comentario XML, la herramienta que lo creó, la seed, el CSV de
 entrada y los porcentajes de tipos solicitados.
 
+`code/tools/check_vtypes_distribution.py` verifica que los tipos declarados en
+`vehicle_type_percentages` (del comentario XML) sumen `100%` y coincidan tanto
+con los `<vTypeDistribution>` del XML como con la columna `type` del archivo
+`.parquet` empírico. Para cada tipo compara las distribuciones de `accel` y
+`decel` contra los valores empíricos (`accel_smooth > threshold` y
+`|accel_smooth|` para `accel_smooth < -threshold`) mediante pruebas de
+Kolmogorov-Smirnov, Cramér-von Mises y distancia de Wasserstein (y, si hay más
+de un tipo, también reporta las métricas ponderadas de la mezcla de flota):
+
+```bash
+python code/tools/check_vtypes_distribution.py \
+  "source files/car distribution/vtypes.add.xml" \
+  code/dataset_analysis/pNeuma/pneuma_empirical.parquet
+```
+
+Opciones disponibles:
+
+- `--alpha` (por defecto `0.05`): nivel de significancia para las pruebas KS y
+  Cramér-von Mises.
+- `--accel-threshold` (por defecto `0.1`): umbral en m/s² para separar
+  aceleración y desaceleración en `accel_smooth`.
+- `--plot-dir <directorio>`: exporta gráficos SVG de densidad y ECDF por tipo de
+  vehículo.
+- `--json`: imprime el reporte completo en formato JSON.
+
+Códigos de salida: `0` si todas las distribuciones pasan las pruebas, `1` si
+alguna distribución no coincide con los datos empíricos y `2` ante errores de
+entrada o inconsistencias en `vehicle_type_percentages`.
+
 Internamente, Stage 1 está dividido en dos módulos:
 
 - [`code/pipeline/generate_base_files/generate_routes.py`](code/pipeline/generate_base_files/generate_routes.py)
