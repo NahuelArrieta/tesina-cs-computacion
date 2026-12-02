@@ -114,15 +114,19 @@ No genera ni modifica los `.rou.xml`.
 
 ```bash
 python code/tools/generate_vtypes.py \
-  code/dataset_analysis/pNeuma/sumo_params.csv \
+  code/dataset_analysis/pNeuma/pneuma_empirical.parquet \
   "source files/car distribution/vtypes.add.xml" \
   --vehicle-type "Car=100" \
+  --num-vtypes 50 \
   --seed 42
 ```
 
-El resultado incluye 50 muestras por distribución y guarda reproduciblemente,
-dentro de un comentario XML, la herramienta que lo creó, la seed, el CSV de
-entrada y los porcentajes de tipos solicitados.
+El resultado incluye la cantidad de muestras indicada por `--num-vtypes`
+(por defecto `50`) por distribución, muestreadas de forma estratificada a
+partir de la distribución empírica del archivo `.parquet` (usando
+`--accel-threshold`, por defecto `0.1` m/s²), y guarda reproduciblemente dentro
+de un comentario XML la herramienta que lo creó, la seed, `num_vtypes`, el
+`.parquet` de entrada y los porcentajes de tipos solicitados.
 
 `code/tools/check_vtypes_distribution.py` verifica que los tipos declarados en
 `vehicle_type_percentages` (del comentario XML) sumen `100%` y coincidan tanto
