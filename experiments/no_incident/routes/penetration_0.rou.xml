@@ -1,0 +1,357 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!--cav_penetration=0; routes_seed=420-->
+    <vType id="CAV" vClass="passenger" carFollowModel="IDM" accel="2.6" decel="2.0" emergencyDecel="4.5" tau="0.5" minGap="2.0" stepping="0.1" />
+    <vTypeDistribution id="hdv_car">
+        <vType id="hdv_car_0" accel="1.81" decel="0.49" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_1" accel="2.79" decel="5.19" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_2" accel="4.59" decel="0.69" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_3" accel="2.12" decel="1.20" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_4" accel="1.20" decel="1.45" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_5" accel="5.27" decel="0.28" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_6" accel="0.37" decel="3.12" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_7" accel="0.19" decel="0.44" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_8" accel="0.49" decel="0.11" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_9" accel="2.08" decel="2.14" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_10" accel="3.86" decel="0.19" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_11" accel="0.62" decel="2.08" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_12" accel="2.67" decel="0.60" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_13" accel="6.49" decel="1.73" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_14" accel="0.82" decel="0.34" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_15" accel="3.13" decel="0.72" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_16" accel="1.63" decel="2.16" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_17" accel="1.94" decel="4.81" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_18" accel="4.48" decel="0.32" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_19" accel="1.13" decel="0.43" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_20" accel="0.27" decel="2.31" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_21" accel="4.90" decel="3.19" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_22" accel="1.86" decel="4.29" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_23" accel="1.27" decel="0.26" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_24" accel="3.74" decel="1.25" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_25" accel="0.53" decel="0.89" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_26" accel="1.58" decel="0.92" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_27" accel="1.48" decel="1.91" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_28" accel="3.32" decel="1.49" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_29" accel="1.37" decel="3.66" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_30" accel="2.33" decel="0.83" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_31" accel="4.26" decel="3.90" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_32" accel="5.93" decel="0.97" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_33" accel="1.42" decel="1.12" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_34" accel="1.10" decel="0.86" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_35" accel="2.47" decel="1.03" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_36" accel="0.95" decel="6.99" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_37" accel="2.60" decel="2.67" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_38" accel="1.35" decel="2.21" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_39" accel="4.17" decel="2.72" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_40" accel="1.77" decel="1.94" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_41" accel="0.87" decel="1.69" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_42" accel="1.24" decel="0.64" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_43" accel="3.41" decel="2.40" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_44" accel="2.95" decel="1.75" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_45" accel="0.30" decel="3.53" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_46" accel="6.19" decel="1.56" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_47" accel="0.14" decel="2.05" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_48" accel="5.52" decel="4.61" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_49" accel="1.51" decel="0.49" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_50" accel="1.66" decel="3.83" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_51" accel="3.21" decel="1.62" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_52" accel="0.77" decel="0.38" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_53" accel="2.28" decel="0.57" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_54" accel="4.07" decel="1.07" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_55" accel="0.42" decel="5.99" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_56" accel="1.96" decel="2.37" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_57" accel="7.06" decel="5.65" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_58" accel="0.55" decel="1.84" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_59" accel="0.71" decel="1.37" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_60" accel="1.17" decel="0.76" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_61" accel="2.17" decel="0.80" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_62" accel="1.07" decel="1.35" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_63" accel="2.24" decel="3.27" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_64" accel="0.47" decel="4.57" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_65" accel="5.06" decel="5.40" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_66" accel="0.65" decel="3.42" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_67" accel="0.99" decel="1.63" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_68" accel="3.61" decel="0.22" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_69" accel="1.04" decel="7.62" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_70" accel="0.31" decel="2.87" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_71" accel="1.46" decel="2.62" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_72" accel="0.60" decel="2.54" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_73" accel="0.78" decel="2.48" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_74" accel="0.41" decel="1.40" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_75" accel="0.92" decel="4.11" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_76" accel="2.85" decel="0.52" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_77" accel="3.02" decel="1.54" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_78" accel="2.39" decel="1.10" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_79" accel="0.34" decel="0.81" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_80" accel="0.67" decel="0.36" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_81" accel="2.01" decel="0.17" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_82" accel="0.74" decel="1.79" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_83" accel="1.32" decel="0.98" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_84" accel="3.48" decel="2.97" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_85" accel="0.20" decel="0.68" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_86" accel="1.57" decel="2.00" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_87" accel="2.43" decel="2.79" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_88" accel="8.92" decel="4.18" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_89" accel="3.65" decel="0.24" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_90" accel="2.77" decel="4.99" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_91" accel="0.25" decel="0.15" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_92" accel="0.46" decel="8.22" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_93" accel="1.73" decel="1.17" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_94" accel="1.00" decel="6.32" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_95" accel="0.17" decel="3.06" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_96" accel="0.83" decel="1.24" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_97" accel="2.55" decel="3.56" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_98" accel="1.89" decel="0.57" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+        <vType id="hdv_car_99" accel="0.12" decel="1.29" length="4.5" minGap="2.5" tau="1.2" sigma="0.5" />
+    </vTypeDistribution>
+    <vehicle id="0" depart="0.00" departLane="best" departSpeed="max" route="route_00000" type="hdv_car" />
+    <vehicle id="1" depart="2.00" departLane="best" departSpeed="max" route="route_00001" type="hdv_car" />
+    <vehicle id="2" depart="4.00" departLane="best" departSpeed="max" route="route_00002" type="hdv_car" />
+    <vehicle id="3" depart="6.00" departLane="best" departSpeed="max" route="route_00003" type="hdv_car" />
+    <vehicle id="4" depart="8.00" departLane="best" departSpeed="max" route="route_00004" type="hdv_car" />
+    <vehicle id="5" depart="10.00" departLane="best" departSpeed="max" route="route_00005" type="hdv_car" />
+    <vehicle id="6" depart="12.00" departLane="best" departSpeed="max" route="route_00006" type="hdv_car" />
+    <vehicle id="7" depart="14.00" departLane="best" departSpeed="max" route="route_00007" type="hdv_car" />
+    <vehicle id="8" depart="16.00" departLane="best" departSpeed="max" route="route_00008" type="hdv_car" />
+    <vehicle id="9" depart="18.00" departLane="best" departSpeed="max" route="route_00009" type="hdv_car" />
+    <vehicle id="10" depart="20.00" departLane="best" departSpeed="max" route="route_00010" type="hdv_car" />
+    <vehicle id="11" depart="22.00" departLane="best" departSpeed="max" route="route_00011" type="hdv_car" />
+    <vehicle id="12" depart="24.00" departLane="best" departSpeed="max" route="route_00012" type="hdv_car" />
+    <vehicle id="13" depart="26.00" departLane="best" departSpeed="max" route="route_00013" type="hdv_car" />
+    <vehicle id="14" depart="28.00" departLane="best" departSpeed="max" route="route_00014" type="hdv_car" />
+    <vehicle id="15" depart="30.00" departLane="best" departSpeed="max" route="route_00015" type="hdv_car" />
+    <vehicle id="16" depart="32.00" departLane="best" departSpeed="max" route="route_00016" type="hdv_car" />
+    <vehicle id="17" depart="34.00" departLane="best" departSpeed="max" route="route_00017" type="hdv_car" />
+    <vehicle id="18" depart="36.00" departLane="best" departSpeed="max" route="route_00018" type="hdv_car" />
+    <vehicle id="19" depart="38.00" departLane="best" departSpeed="max" route="route_00019" type="hdv_car" />
+    <vehicle id="20" depart="40.00" departLane="best" departSpeed="max" route="route_00020" type="hdv_car" />
+    <vehicle id="21" depart="42.00" departLane="best" departSpeed="max" route="route_00021" type="hdv_car" />
+    <vehicle id="22" depart="44.00" departLane="best" departSpeed="max" route="route_00022" type="hdv_car" />
+    <vehicle id="23" depart="46.00" departLane="best" departSpeed="max" route="route_00023" type="hdv_car" />
+    <vehicle id="24" depart="48.00" departLane="best" departSpeed="max" route="route_00024" type="hdv_car" />
+    <vehicle id="25" depart="50.00" departLane="best" departSpeed="max" route="route_00025" type="hdv_car" />
+    <vehicle id="26" depart="52.00" departLane="best" departSpeed="max" route="route_00026" type="hdv_car" />
+    <vehicle id="27" depart="54.00" departLane="best" departSpeed="max" route="route_00027" type="hdv_car" />
+    <vehicle id="28" depart="56.00" departLane="best" departSpeed="max" route="route_00028" type="hdv_car" />
+    <vehicle id="29" depart="58.00" departLane="best" departSpeed="max" route="route_00029" type="hdv_car" />
+    <vehicle id="30" depart="60.00" departLane="best" departSpeed="max" route="route_00030" type="hdv_car" />
+    <vehicle id="31" depart="62.00" departLane="best" departSpeed="max" route="route_00031" type="hdv_car" />
+    <vehicle id="32" depart="64.00" departLane="best" departSpeed="max" route="route_00032" type="hdv_car" />
+    <vehicle id="33" depart="66.00" departLane="best" departSpeed="max" route="route_00033" type="hdv_car" />
+    <vehicle id="34" depart="68.00" departLane="best" departSpeed="max" route="route_00034" type="hdv_car" />
+    <vehicle id="35" depart="70.00" departLane="best" departSpeed="max" route="route_00035" type="hdv_car" />
+    <vehicle id="36" depart="72.00" departLane="best" departSpeed="max" route="route_00036" type="hdv_car" />
+    <vehicle id="37" depart="74.00" departLane="best" departSpeed="max" route="route_00037" type="hdv_car" />
+    <vehicle id="38" depart="76.00" departLane="best" departSpeed="max" route="route_00038" type="hdv_car" />
+    <vehicle id="39" depart="78.00" departLane="best" departSpeed="max" route="route_00039" type="hdv_car" />
+    <vehicle id="40" depart="80.00" departLane="best" departSpeed="max" route="route_00040" type="hdv_car" />
+    <vehicle id="41" depart="82.00" departLane="best" departSpeed="max" route="route_00041" type="hdv_car" />
+    <vehicle id="42" depart="84.00" departLane="best" departSpeed="max" route="route_00042" type="hdv_car" />
+    <vehicle id="43" depart="86.00" departLane="best" departSpeed="max" route="route_00043" type="hdv_car" />
+    <vehicle id="44" depart="88.00" departLane="best" departSpeed="max" route="route_00044" type="hdv_car" />
+    <vehicle id="45" depart="90.00" departLane="best" departSpeed="max" route="route_00045" type="hdv_car" />
+    <vehicle id="46" depart="92.00" departLane="best" departSpeed="max" route="route_00046" type="hdv_car" />
+    <vehicle id="47" depart="94.00" departLane="best" departSpeed="max" route="route_00047" type="hdv_car" />
+    <vehicle id="48" depart="96.00" departLane="best" departSpeed="max" route="route_00048" type="hdv_car" />
+    <vehicle id="49" depart="98.00" departLane="best" departSpeed="max" route="route_00049" type="hdv_car" />
+    <vehicle id="50" depart="100.00" departLane="best" departSpeed="max" route="route_00050" type="hdv_car" />
+    <vehicle id="51" depart="102.00" departLane="best" departSpeed="max" route="route_00051" type="hdv_car" />
+    <vehicle id="52" depart="104.00" departLane="best" departSpeed="max" route="route_00052" type="hdv_car" />
+    <vehicle id="53" depart="106.00" departLane="best" departSpeed="max" route="route_00053" type="hdv_car" />
+    <vehicle id="54" depart="108.00" departLane="best" departSpeed="max" route="route_00054" type="hdv_car" />
+    <vehicle id="55" depart="110.00" departLane="best" departSpeed="max" route="route_00055" type="hdv_car" />
+    <vehicle id="56" depart="112.00" departLane="best" departSpeed="max" route="route_00056" type="hdv_car" />
+    <vehicle id="57" depart="114.00" departLane="best" departSpeed="max" route="route_00057" type="hdv_car" />
+    <vehicle id="58" depart="116.00" departLane="best" departSpeed="max" route="route_00058" type="hdv_car" />
+    <vehicle id="59" depart="118.00" departLane="best" departSpeed="max" route="route_00059" type="hdv_car" />
+    <vehicle id="60" depart="120.00" departLane="best" departSpeed="max" route="route_00060" type="hdv_car" />
+    <vehicle id="61" depart="122.00" departLane="best" departSpeed="max" route="route_00061" type="hdv_car" />
+    <vehicle id="62" depart="124.00" departLane="best" departSpeed="max" route="route_00062" type="hdv_car" />
+    <vehicle id="63" depart="126.00" departLane="best" departSpeed="max" route="route_00063" type="hdv_car" />
+    <vehicle id="64" depart="128.00" departLane="best" departSpeed="max" route="route_00064" type="hdv_car" />
+    <vehicle id="65" depart="130.00" departLane="best" departSpeed="max" route="route_00065" type="hdv_car" />
+    <vehicle id="66" depart="132.00" departLane="best" departSpeed="max" route="route_00066" type="hdv_car" />
+    <vehicle id="67" depart="134.00" departLane="best" departSpeed="max" route="route_00067" type="hdv_car" />
+    <vehicle id="68" depart="136.00" departLane="best" departSpeed="max" route="route_00068" type="hdv_car" />
+    <vehicle id="69" depart="138.00" departLane="best" departSpeed="max" route="route_00069" type="hdv_car" />
+    <vehicle id="70" depart="140.00" departLane="best" departSpeed="max" route="route_00070" type="hdv_car" />
+    <vehicle id="71" depart="142.00" departLane="best" departSpeed="max" route="route_00071" type="hdv_car" />
+    <vehicle id="72" depart="144.00" departLane="best" departSpeed="max" route="route_00072" type="hdv_car" />
+    <vehicle id="73" depart="146.00" departLane="best" departSpeed="max" route="route_00073" type="hdv_car" />
+    <vehicle id="74" depart="148.00" departLane="best" departSpeed="max" route="route_00074" type="hdv_car" />
+    <vehicle id="75" depart="150.00" departLane="best" departSpeed="max" route="route_00075" type="hdv_car" />
+    <vehicle id="76" depart="152.00" departLane="best" departSpeed="max" route="route_00076" type="hdv_car" />
+    <vehicle id="77" depart="154.00" departLane="best" departSpeed="max" route="route_00077" type="hdv_car" />
+    <vehicle id="78" depart="156.00" departLane="best" departSpeed="max" route="route_00078" type="hdv_car" />
+    <vehicle id="79" depart="158.00" departLane="best" departSpeed="max" route="route_00079" type="hdv_car" />
+    <vehicle id="80" depart="160.00" departLane="best" departSpeed="max" route="route_00080" type="hdv_car" />
+    <vehicle id="81" depart="162.00" departLane="best" departSpeed="max" route="route_00081" type="hdv_car" />
+    <vehicle id="82" depart="164.00" departLane="best" departSpeed="max" route="route_00082" type="hdv_car" />
+    <vehicle id="83" depart="166.00" departLane="best" departSpeed="max" route="route_00083" type="hdv_car" />
+    <vehicle id="84" depart="168.00" departLane="best" departSpeed="max" route="route_00084" type="hdv_car" />
+    <vehicle id="85" depart="170.00" departLane="best" departSpeed="max" route="route_00085" type="hdv_car" />
+    <vehicle id="86" depart="172.00" departLane="best" departSpeed="max" route="route_00086" type="hdv_car" />
+    <vehicle id="87" depart="174.00" departLane="best" departSpeed="max" route="route_00087" type="hdv_car" />
+    <vehicle id="88" depart="176.00" departLane="best" departSpeed="max" route="route_00088" type="hdv_car" />
+    <vehicle id="89" depart="178.00" departLane="best" departSpeed="max" route="route_00089" type="hdv_car" />
+    <vehicle id="90" depart="180.00" departLane="best" departSpeed="max" route="route_00090" type="hdv_car" />
+    <vehicle id="91" depart="182.00" departLane="best" departSpeed="max" route="route_00091" type="hdv_car" />
+    <vehicle id="92" depart="184.00" departLane="best" departSpeed="max" route="route_00092" type="hdv_car" />
+    <vehicle id="93" depart="186.00" departLane="best" departSpeed="max" route="route_00093" type="hdv_car" />
+    <vehicle id="94" depart="188.00" departLane="best" departSpeed="max" route="route_00094" type="hdv_car" />
+    <vehicle id="95" depart="190.00" departLane="best" departSpeed="max" route="route_00095" type="hdv_car" />
+    <vehicle id="96" depart="192.00" departLane="best" departSpeed="max" route="route_00096" type="hdv_car" />
+    <vehicle id="97" depart="194.00" departLane="best" departSpeed="max" route="route_00097" type="hdv_car" />
+    <vehicle id="98" depart="196.00" departLane="best" departSpeed="max" route="route_00098" type="hdv_car" />
+    <vehicle id="99" depart="198.00" departLane="best" departSpeed="max" route="route_00099" type="hdv_car" />
+    <vehicle id="100" depart="200.00" departLane="best" departSpeed="max" route="route_00100" type="hdv_car" />
+    <vehicle id="101" depart="202.00" departLane="best" departSpeed="max" route="route_00101" type="hdv_car" />
+    <vehicle id="102" depart="204.00" departLane="best" departSpeed="max" route="route_00102" type="hdv_car" />
+    <vehicle id="103" depart="206.00" departLane="best" departSpeed="max" route="route_00103" type="hdv_car" />
+    <vehicle id="104" depart="208.00" departLane="best" departSpeed="max" route="route_00104" type="hdv_car" />
+    <vehicle id="105" depart="210.00" departLane="best" departSpeed="max" route="route_00105" type="hdv_car" />
+    <vehicle id="106" depart="212.00" departLane="best" departSpeed="max" route="route_00106" type="hdv_car" />
+    <vehicle id="107" depart="214.00" departLane="best" departSpeed="max" route="route_00107" type="hdv_car" />
+    <vehicle id="108" depart="216.00" departLane="best" departSpeed="max" route="route_00108" type="hdv_car" />
+    <vehicle id="109" depart="218.00" departLane="best" departSpeed="max" route="route_00109" type="hdv_car" />
+    <vehicle id="110" depart="220.00" departLane="best" departSpeed="max" route="route_00110" type="hdv_car" />
+    <vehicle id="111" depart="222.00" departLane="best" departSpeed="max" route="route_00111" type="hdv_car" />
+    <vehicle id="112" depart="224.00" departLane="best" departSpeed="max" route="route_00112" type="hdv_car" />
+    <vehicle id="113" depart="226.00" departLane="best" departSpeed="max" route="route_00113" type="hdv_car" />
+    <vehicle id="114" depart="228.00" departLane="best" departSpeed="max" route="route_00114" type="hdv_car" />
+    <vehicle id="115" depart="230.00" departLane="best" departSpeed="max" route="route_00115" type="hdv_car" />
+    <vehicle id="116" depart="232.00" departLane="best" departSpeed="max" route="route_00116" type="hdv_car" />
+    <vehicle id="117" depart="234.00" departLane="best" departSpeed="max" route="route_00117" type="hdv_car" />
+    <vehicle id="118" depart="236.00" departLane="best" departSpeed="max" route="route_00118" type="hdv_car" />
+    <vehicle id="119" depart="238.00" departLane="best" departSpeed="max" route="route_00119" type="hdv_car" />
+    <vehicle id="120" depart="240.00" departLane="best" departSpeed="max" route="route_00120" type="hdv_car" />
+    <vehicle id="121" depart="242.00" departLane="best" departSpeed="max" route="route_00121" type="hdv_car" />
+    <vehicle id="122" depart="244.00" departLane="best" departSpeed="max" route="route_00122" type="hdv_car" />
+    <vehicle id="123" depart="246.00" departLane="best" departSpeed="max" route="route_00123" type="hdv_car" />
+    <vehicle id="124" depart="248.00" departLane="best" departSpeed="max" route="route_00124" type="hdv_car" />
+    <vehicle id="125" depart="250.00" departLane="best" departSpeed="max" route="route_00125" type="hdv_car" />
+    <vehicle id="126" depart="252.00" departLane="best" departSpeed="max" route="route_00126" type="hdv_car" />
+    <vehicle id="127" depart="254.00" departLane="best" departSpeed="max" route="route_00127" type="hdv_car" />
+    <vehicle id="128" depart="256.00" departLane="best" departSpeed="max" route="route_00128" type="hdv_car" />
+    <vehicle id="129" depart="258.00" departLane="best" departSpeed="max" route="route_00129" type="hdv_car" />
+    <vehicle id="130" depart="260.00" departLane="best" departSpeed="max" route="route_00089" type="hdv_car" />
+    <vehicle id="131" depart="262.00" departLane="best" departSpeed="max" route="route_00130" type="hdv_car" />
+    <vehicle id="132" depart="264.00" departLane="best" departSpeed="max" route="route_00131" type="hdv_car" />
+    <vehicle id="133" depart="266.00" departLane="best" departSpeed="max" route="route_00132" type="hdv_car" />
+    <vehicle id="134" depart="268.00" departLane="best" departSpeed="max" route="route_00133" type="hdv_car" />
+    <vehicle id="135" depart="270.00" departLane="best" departSpeed="max" route="route_00134" type="hdv_car" />
+    <vehicle id="136" depart="272.00" departLane="best" departSpeed="max" route="route_00135" type="hdv_car" />
+    <vehicle id="137" depart="274.00" departLane="best" departSpeed="max" route="route_00136" type="hdv_car" />
+    <vehicle id="138" depart="276.00" departLane="best" departSpeed="max" route="route_00137" type="hdv_car" />
+    <vehicle id="139" depart="278.00" departLane="best" departSpeed="max" route="route_00138" type="hdv_car" />
+    <vehicle id="140" depart="280.00" departLane="best" departSpeed="max" route="route_00139" type="hdv_car" />
+    <vehicle id="141" depart="282.00" departLane="best" departSpeed="max" route="route_00060" type="hdv_car" />
+    <vehicle id="142" depart="284.00" departLane="best" departSpeed="max" route="route_00140" type="hdv_car" />
+    <vehicle id="143" depart="286.00" departLane="best" departSpeed="max" route="route_00141" type="hdv_car" />
+    <vehicle id="144" depart="288.00" departLane="best" departSpeed="max" route="route_00142" type="hdv_car" />
+    <vehicle id="145" depart="290.00" departLane="best" departSpeed="max" route="route_00143" type="hdv_car" />
+    <vehicle id="146" depart="292.00" departLane="best" departSpeed="max" route="route_00144" type="hdv_car" />
+    <vehicle id="147" depart="294.00" departLane="best" departSpeed="max" route="route_00145" type="hdv_car" />
+    <vehicle id="148" depart="296.00" departLane="best" departSpeed="max" route="route_00146" type="hdv_car" />
+    <vehicle id="149" depart="298.00" departLane="best" departSpeed="max" route="route_00147" type="hdv_car" />
+    <vehicle id="150" depart="300.00" departLane="best" departSpeed="max" route="route_00148" type="hdv_car" />
+    <vehicle id="151" depart="302.00" departLane="best" departSpeed="max" route="route_00149" type="hdv_car" />
+    <vehicle id="152" depart="304.00" departLane="best" departSpeed="max" route="route_00150" type="hdv_car" />
+    <vehicle id="153" depart="306.00" departLane="best" departSpeed="max" route="route_00122" type="hdv_car" />
+    <vehicle id="154" depart="308.00" departLane="best" departSpeed="max" route="route_00151" type="hdv_car" />
+    <vehicle id="155" depart="310.00" departLane="best" departSpeed="max" route="route_00152" type="hdv_car" />
+    <vehicle id="156" depart="312.00" departLane="best" departSpeed="max" route="route_00153" type="hdv_car" />
+    <vehicle id="157" depart="314.00" departLane="best" departSpeed="max" route="route_00154" type="hdv_car" />
+    <vehicle id="158" depart="316.00" departLane="best" departSpeed="max" route="route_00155" type="hdv_car" />
+    <vehicle id="159" depart="318.00" departLane="best" departSpeed="max" route="route_00156" type="hdv_car" />
+    <vehicle id="160" depart="320.00" departLane="best" departSpeed="max" route="route_00157" type="hdv_car" />
+    <vehicle id="161" depart="322.00" departLane="best" departSpeed="max" route="route_00158" type="hdv_car" />
+    <vehicle id="162" depart="324.00" departLane="best" departSpeed="max" route="route_00159" type="hdv_car" />
+    <vehicle id="163" depart="326.00" departLane="best" departSpeed="max" route="route_00160" type="hdv_car" />
+    <vehicle id="164" depart="328.00" departLane="best" departSpeed="max" route="route_00161" type="hdv_car" />
+    <vehicle id="165" depart="330.00" departLane="best" departSpeed="max" route="route_00152" type="hdv_car" />
+    <vehicle id="166" depart="332.00" departLane="best" departSpeed="max" route="route_00162" type="hdv_car" />
+    <vehicle id="167" depart="334.00" departLane="best" departSpeed="max" route="route_00163" type="hdv_car" />
+    <vehicle id="168" depart="336.00" departLane="best" departSpeed="max" route="route_00164" type="hdv_car" />
+    <vehicle id="169" depart="338.00" departLane="best" departSpeed="max" route="route_00165" type="hdv_car" />
+    <vehicle id="170" depart="340.00" departLane="best" departSpeed="max" route="route_00113" type="hdv_car" />
+    <vehicle id="171" depart="342.00" departLane="best" departSpeed="max" route="route_00166" type="hdv_car" />
+    <vehicle id="172" depart="344.00" departLane="best" departSpeed="max" route="route_00167" type="hdv_car" />
+    <vehicle id="173" depart="346.00" departLane="best" departSpeed="max" route="route_00168" type="hdv_car" />
+    <vehicle id="174" depart="348.00" departLane="best" departSpeed="max" route="route_00169" type="hdv_car" />
+    <vehicle id="175" depart="350.00" departLane="best" departSpeed="max" route="route_00170" type="hdv_car" />
+    <vehicle id="176" depart="352.00" departLane="best" departSpeed="max" route="route_00171" type="hdv_car" />
+    <vehicle id="177" depart="354.00" departLane="best" departSpeed="max" route="route_00172" type="hdv_car" />
+    <vehicle id="178" depart="356.00" departLane="best" departSpeed="max" route="route_00173" type="hdv_car" />
+    <vehicle id="179" depart="358.00" departLane="best" departSpeed="max" route="route_00174" type="hdv_car" />
+    <vehicle id="180" depart="360.00" departLane="best" departSpeed="max" route="route_00175" type="hdv_car" />
+    <vehicle id="181" depart="362.00" departLane="best" departSpeed="max" route="route_00176" type="hdv_car" />
+    <vehicle id="182" depart="364.00" departLane="best" departSpeed="max" route="route_00177" type="hdv_car" />
+    <vehicle id="183" depart="366.00" departLane="best" departSpeed="max" route="route_00178" type="hdv_car" />
+    <vehicle id="184" depart="368.00" departLane="best" departSpeed="max" route="route_00179" type="hdv_car" />
+    <vehicle id="185" depart="370.00" departLane="best" departSpeed="max" route="route_00180" type="hdv_car" />
+    <vehicle id="186" depart="372.00" departLane="best" departSpeed="max" route="route_00181" type="hdv_car" />
+    <vehicle id="187" depart="374.00" departLane="best" departSpeed="max" route="route_00182" type="hdv_car" />
+    <vehicle id="188" depart="376.00" departLane="best" departSpeed="max" route="route_00183" type="hdv_car" />
+    <vehicle id="189" depart="378.00" departLane="best" departSpeed="max" route="route_00184" type="hdv_car" />
+    <vehicle id="190" depart="380.00" departLane="best" departSpeed="max" route="route_00185" type="hdv_car" />
+    <vehicle id="191" depart="382.00" departLane="best" departSpeed="max" route="route_00186" type="hdv_car" />
+    <vehicle id="192" depart="384.00" departLane="best" departSpeed="max" route="route_00187" type="hdv_car" />
+    <vehicle id="193" depart="386.00" departLane="best" departSpeed="max" route="route_00188" type="hdv_car" />
+    <vehicle id="194" depart="388.00" departLane="best" departSpeed="max" route="route_00189" type="hdv_car" />
+    <vehicle id="195" depart="390.00" departLane="best" departSpeed="max" route="route_00190" type="hdv_car" />
+    <vehicle id="196" depart="392.00" departLane="best" departSpeed="max" route="route_00191" type="hdv_car" />
+    <vehicle id="197" depart="394.00" departLane="best" departSpeed="max" route="route_00192" type="hdv_car" />
+    <vehicle id="198" depart="396.00" departLane="best" departSpeed="max" route="route_00193" type="hdv_car" />
+    <vehicle id="199" depart="398.00" departLane="best" departSpeed="max" route="route_00194" type="hdv_car" />
+    <vehicle id="200" depart="400.00" departLane="best" departSpeed="max" route="route_00195" type="hdv_car" />
+    <vehicle id="201" depart="402.00" departLane="best" departSpeed="max" route="route_00196" type="hdv_car" />
+    <vehicle id="202" depart="404.00" departLane="best" departSpeed="max" route="route_00197" type="hdv_car" />
+    <vehicle id="203" depart="406.00" departLane="best" departSpeed="max" route="route_00198" type="hdv_car" />
+    <vehicle id="204" depart="408.00" departLane="best" departSpeed="max" route="route_00199" type="hdv_car" />
+    <vehicle id="205" depart="410.00" departLane="best" departSpeed="max" route="route_00200" type="hdv_car" />
+    <vehicle id="206" depart="412.00" departLane="best" departSpeed="max" route="route_00201" type="hdv_car" />
+    <vehicle id="207" depart="414.00" departLane="best" departSpeed="max" route="route_00202" type="hdv_car" />
+    <vehicle id="208" depart="416.00" departLane="best" departSpeed="max" route="route_00203" type="hdv_car" />
+    <vehicle id="209" depart="418.00" departLane="best" departSpeed="max" route="route_00204" type="hdv_car" />
+    <vehicle id="210" depart="420.00" departLane="best" departSpeed="max" route="route_00205" type="hdv_car" />
+    <vehicle id="211" depart="422.00" departLane="best" departSpeed="max" route="route_00206" type="hdv_car" />
+    <vehicle id="212" depart="424.00" departLane="best" departSpeed="max" route="route_00207" type="hdv_car" />
+    <vehicle id="213" depart="426.00" departLane="best" departSpeed="max" route="route_00208" type="hdv_car" />
+    <vehicle id="214" depart="428.00" departLane="best" departSpeed="max" route="route_00209" type="hdv_car" />
+    <vehicle id="215" depart="430.00" departLane="best" departSpeed="max" route="route_00210" type="hdv_car" />
+    <vehicle id="216" depart="432.00" departLane="best" departSpeed="max" route="route_00211" type="hdv_car" />
+    <vehicle id="217" depart="434.00" departLane="best" departSpeed="max" route="route_00212" type="hdv_car" />
+    <vehicle id="218" depart="436.00" departLane="best" departSpeed="max" route="route_00213" type="hdv_car" />
+    <vehicle id="219" depart="438.00" departLane="best" departSpeed="max" route="route_00214" type="hdv_car" />
+    <vehicle id="220" depart="440.00" departLane="best" departSpeed="max" route="route_00215" type="hdv_car" />
+    <vehicle id="221" depart="442.00" departLane="best" departSpeed="max" route="route_00216" type="hdv_car" />
+    <vehicle id="222" depart="444.00" departLane="best" departSpeed="max" route="route_00217" type="hdv_car" />
+    <vehicle id="223" depart="446.00" departLane="best" departSpeed="max" route="route_00218" type="hdv_car" />
+    <vehicle id="224" depart="448.00" departLane="best" departSpeed="max" route="route_00219" type="hdv_car" />
+    <vehicle id="225" depart="450.00" departLane="best" departSpeed="max" route="route_00220" type="hdv_car" />
+    <vehicle id="226" depart="452.00" departLane="best" departSpeed="max" route="route_00221" type="hdv_car" />
+    <vehicle id="227" depart="454.00" departLane="best" departSpeed="max" route="route_00222" type="hdv_car" />
+    <vehicle id="228" depart="456.00" departLane="best" departSpeed="max" route="route_00223" type="hdv_car" />
+    <vehicle id="229" depart="458.00" departLane="best" departSpeed="max" route="route_00224" type="hdv_car" />
+    <vehicle id="230" depart="460.00" departLane="best" departSpeed="max" route="route_00225" type="hdv_car" />
+    <vehicle id="231" depart="462.00" departLane="best" departSpeed="max" route="route_00226" type="hdv_car" />
+    <vehicle id="232" depart="464.00" departLane="best" departSpeed="max" route="route_00227" type="hdv_car" />
+    <vehicle id="233" depart="466.00" departLane="best" departSpeed="max" route="route_00228" type="hdv_car" />
+    <vehicle id="234" depart="468.00" departLane="best" departSpeed="max" route="route_00229" type="hdv_car" />
+    <vehicle id="235" depart="470.00" departLane="best" departSpeed="max" route="route_00230" type="hdv_car" />
+    <vehicle id="236" depart="472.00" departLane="best" departSpeed="max" route="route_00231" type="hdv_car" />
+    <vehicle id="237" depart="474.00" departLane="best" departSpeed="max" route="route_00232" type="hdv_car" />
+    <vehicle id="238" depart="476.00" departLane="best" departSpeed="max" route="route_00233" type="hdv_car" />
+    <vehicle id="239" depart="478.00" departLane="best" departSpeed="max" route="route_00234" type="hdv_car" />
+    <vehicle id="240" depart="480.00" departLane="best" departSpeed="max" route="route_00235" type="hdv_car" />
+    <vehicle id="241" depart="482.00" departLane="best" departSpeed="max" route="route_00236" type="hdv_car" />
+    <vehicle id="242" depart="484.00" departLane="best" departSpeed="max" route="route_00237" type="hdv_car" />
+    <vehicle id="243" depart="486.00" departLane="best" departSpeed="max" route="route_00238" type="hdv_car" />
+    <vehicle id="244" depart="488.00" departLane="best" departSpeed="max" route="route_00239" type="hdv_car" />
+    <vehicle id="245" depart="490.00" departLane="best" departSpeed="max" route="route_00240" type="hdv_car" />
+    <vehicle id="246" depart="492.00" departLane="best" departSpeed="max" route="route_00241" type="hdv_car" />
+    <vehicle id="247" depart="494.00" departLane="best" departSpeed="max" route="route_00242" type="hdv_car" />
+    <vehicle id="248" depart="496.00" departLane="best" departSpeed="max" route="route_00243" type="hdv_car" />
+    <vehicle id="249" depart="498.00" departLane="best" departSpeed="max" route="route_00244" type="hdv_car" />
+</routes>
